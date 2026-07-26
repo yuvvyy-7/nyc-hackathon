@@ -19,7 +19,7 @@ loginForm.addEventListener("submit", async (e) => {
         alert(error.message);
         return;
     }
+    console.log("logged in");
 
-
-    window.location.href = "./dashboard.html";
+    window.location.href = './dashboard.html';
 });

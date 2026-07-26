@@ -18,6 +18,9 @@
   },
   "homepage": "https://github.com/hamzacaptain493-creator/nyc-hackathon#readme",
   "dependencies": {
-    "dotenv": "^17.4.2"
-  }
+    "@supabase/supabase-js": "^2.110.8",
+    "dotenv": "^17.4.2",
+    "supabase": "^2.109.1"
+  },
+  "type": "commonjs"
 }
