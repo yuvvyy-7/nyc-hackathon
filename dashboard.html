@@ -5,10 +5,73 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <!-- <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script> -->
      <link rel="stylesheet" href="./src/output.css">  
-</head>
-  <body class="bg-red-200">
-    <h1 class="font-['Pacifico',cursive] text-8xl">Dashboard</h1>
+     <link href="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.css" rel="stylesheet" />
 
-    
+</head>
+  <body class="bg-zinc-400/10">
+     <header class="ml-55 mt-5 h-15 flex gap-7 align-center font-['Pacifico',cursive]">
+        <div class="basis-2/6 text-4xl m-2 flex gap-2 text-center">
+            <div>
+                <svg class="mt-1 w-[33px] h-[33px] text-gray-800 dark:text-black" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
+                    <path stroke="currentColor" stroke-linejoin="round" stroke-width="2" d="M4 5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5Zm16 14a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1v-2a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2ZM4 13a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-6Zm16-2a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v6Z"/>
+                </svg>
+
+            </div>
+            <div>
+                Memory Stream
+            </div>
+        </div>
+        
+        <div class="basis-2/6">
+            
+            <form class="max-w-md mx-auto mt-2">   
+                <label for="search" class="block mb-2.5 text-sm font-medium text-heading sr-only ">Search</label>
+                <div class="relative">
+                    <div class="absolute inset-y-0 start-0 flex items-center ps-3 pointer-events-none">
+                        <svg class="w-4 h-4 text-body" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-width="2" d="m21 21-3.5-3.5M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Z"/></svg>
+                    </div>
+                    <input type="search" id="search" class="block w-full p-3 ps-9 bg-neutral-secondary-medium border border-default-medium text-heading text-sm rounded-base focus:ring-brand focus:border-brand shadow-xs placeholder:text-body rounded-xl" placeholder="Search" required />
+                </div>
+            </form>
+
+        </div>
+
+        <div class="basis-2/6 flex gap-15 justify-end mr-10 self-center text-xl pt-5 mb-4">
+            
+            <svg class="w-[31px] h-[31px] text-black dark:text-black" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M17.133 12.632v-1.8a5.406 5.406 0 0 0-4.154-5.262.955.955 0 0 0 .021-.106V3.1a1 1 0 0 0-2 0v2.364a.955.955 0 0 0 .021.106 5.406 5.406 0 0 0-4.154 5.262v1.8C6.867 15.018 5 15.614 5 16.807 5 17.4 5 18 5.538 18h12.924C19 18 19 17.4 19 16.807c0-1.193-1.867-1.789-1.867-4.175ZM8.823 19a3.453 3.453 0 0 0 6.354 0H8.823Z"/>
+            </svg>
+
+            
+        </div>
+       
+
+    </header>
+
+    <navbar class="absolute left-0 top-0 bottom-0 w-50 border-r-2 z-100 bg-white flex flex-col font-['Pacifico',cursive]">
+        <div class="flex gap-5">
+            
+            <div class=" text-3xl ml-3 mt-3">
+             Kept
+            </div>
+        </div>
+        <div>
+            <div class="font-mono ml-4 mt-13 text-md text-zinc-800">
+                NAVIGATION
+            </div>
+            <div class="p-2 mx-5 mt-4 my-3 text-[20px] text-black hover:bg-zinc-300 rounded-md">
+                Add Memory
+            </div>
+            <div class="p-2 mx-5 mt-4 my-3 text-[20px] text-black hover:bg-zinc-300 rounded-md">
+                Profile
+            </div>
+        </div>
+        
+    </navbar>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
+
   </body>
 </html>
