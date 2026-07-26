@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Timeline - Kept</title>
+
+    <link
+        href="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.css"
+        rel="stylesheet"
+    />
+
+    <link
+        rel="stylesheet"
+        href="./src/output.css"
+    >
+</head>
+
+
+<body class="bg-zinc-900/10 min-h-screen">
+
+
+    <!-- NAVBAR -->
+
+    <header class="border-b bg-zinc-300 h-15 flex items-center">
+
+        <div class="basis-1/2">
+
+            <div
+                class="ml-10 text-3xl font-['Pacifico',cursive]"
+            >
+                Kept
+            </div>
+
+        </div>
+
+
+        <div class="basis-1/2 flex justify-end mr-10 gap-10">
+
+            <a
+                href="dashboard.html"
+                class="mr-6 hover:underline self-center font-['Pacifico',cursive] text-xl"
+            >
+                Dashboard
+            </a>
+
+            <a
+                href="addmemory.html"
+                class="bg-zinc-700 text-white px-4 py-2 rounded-lg hover:bg-zinc-800"
+            >
+                + Add Memory
+            </a>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- MAIN -->
+
+    <main class="max-w-4xl mx-auto px-6 py-16">
+
+
+        <!-- PAGE HEADING -->
+
+        <div class="text-center mb-20">
+
+            <h1
+                class="text-4xl font-['Pacifico',cursive]"
+            >
+                Your Timeline
+            </h1>
+
+            <p class="text-zinc-600 mt-3">
+                Everything you've chosen to keep, in one place.
+            </p>
+
+        </div>
+
+
+
+        <!-- LOADING -->
+
+        <div
+            id="loading"
+            class="text-center text-zinc-600"
+        >
+            Loading your memories...
+        </div>
+
+
+
+        <div
+            id="empty-state"
+            class="hidden text-center py-20"
+        >
+
+            <div class="text-5xl mb-5">
+                🕊️
+            </div>
+
+            <h2 class="text-2xl mb-2">
+                Your timeline is empty
+            </h2>
+
+            <p class="text-zinc-600 mb-6">
+                Start keeping moments that matter to you.
+            </p>
+
+            <a
+                href="add-memory.html"
+                class="inline-block bg-zinc-700 text-white px-5 py-3 rounded-lg"
+            >
+                Keep your first memory
+            </a>
+
+        </div>
+
+
+
+        <!-- TIMELINE -->
+
+        <div
+            id="timeline"
+            class="hidden relative"
+        >
+
+            <!-- Vertical line -->
+
+            <div
+                class="absolute left-5 top-0 bottom-0 w-px bg-zinc-400"
+            ></div>
+
+
+            <!-- Memories will be inserted here -->
+
+        </div>
+
+    </main>
+
+
+
+    <!-- SUPABASE -->
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+    <script
+        type="module"
+        src="./scripts/timeline.js"
+    ></script>
+
+</body>
+
+</html>
