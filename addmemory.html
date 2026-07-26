@@ -1,14 +1,176 @@
-<!doctype html>
-<html>
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <!-- <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script> -->
-     <link rel="stylesheet" href="./src/output.css">  
-</head>
-  <body class="bg-red-200">
-    <h1 class="font-['Pacifico',cursive] text-8xl">Add Memory</h1>
+<!DOCTYPE html>
+<html lang="en">
 
-    
-  </body>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Add Memory</title>
+
+    <link
+        href="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.css"
+        rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./src/output.css">
+</head>
+
+<body class="bg-zinc-900/10 min-h-screen flex flex-col pb-20 font-['Pacifico',cursive]">
+
+    <!-- Header -->
+
+    <header class="absolute z-100 left-0 right-0 top-0 border-b bg-zinc-300 flex h-15 items-center">
+
+        <div class="basis-1/2">
+            <div class="ml-10 text-3xl font-['Pacifico',cursive]">
+                Kept
+            </div>
+        </div>
+
+        <div class="basis-1/2 flex justify-end mr-10">
+            <a
+                href="dashboard.html"
+                class="underline"
+            >
+                Back to Dashboard
+            </a>
+        </div>
+
+    </header>
+
+
+    <!-- Main -->
+
+    <main class="flex flex-col items-center mt-20">
+
+        <div class="text-3xl font-['Pacifico',cursive] mb-3">
+            Keep a memory
+        </div>
+
+        <p class="text-zinc-600 mb-10">
+            Save something you don't want to forget.
+        </p>
+
+
+        <!-- Memory Form -->
+
+        <form
+            id="memory-form"
+            class="w-full max-w-xl bg-zinc-300 border border-zinc-400 rounded-lg p-8 shadow"
+        >
+
+            <!-- Title -->
+
+            <div class="mb-5">
+
+                <label
+                    for="memory-title"
+                    class="block mb-2 text-sm font-medium"
+                >
+                    What should we remember?
+                </label>
+
+                <input
+                    type="text"
+                    id="memory-title"
+                    placeholder="My first hackathon"
+                    required
+                    class="bg-white border border-zinc-400 text-sm rounded-lg block w-full p-3"
+                >
+
+            </div>
+
+
+            <!-- Type -->
+
+            <div class="mb-5">
+
+                <label
+                    for="memory-type"
+                    class="block mb-2 text-sm font-medium"
+                >
+                    What kind of memory is this?
+                </label>
+
+                <select
+                    id="memory-type"
+                    class="bg-white border border-zinc-400 text-sm rounded-lg block w-full p-3"
+                >
+
+                    <option value="memory">
+                        🧠 Memory
+                    </option>
+
+                    <option value="promise">
+                        🤝 Promise
+                    </option>
+
+                    <option value="idea">
+                        💡 Idea
+                    </option>
+
+                    <option value="note">
+                        📝 Note
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <!-- Content -->
+
+            <div class="mb-5">
+
+                <label
+                    for="memory-content"
+                    class="block mb-2 text-sm font-medium"
+                >
+                    Tell us about it
+                </label>
+
+                <textarea
+                    id="memory-content"
+                    rows="7"
+                    placeholder="Write down what you want to keep..."
+                    required
+                    class="bg-white border border-zinc-400 text-sm rounded-lg block w-full p-3"
+                ></textarea>
+
+            </div>
+
+
+            <!-- Submit -->
+
+            <button
+                type="submit"
+                class="w-full text-white bg-zinc-700 hover:bg-zinc-800 focus:ring-4 focus:ring-zinc-400 font-medium rounded-lg text-sm px-5 py-3"
+            >
+                Keep this memory
+            </button>
+
+
+            <!-- Message -->
+
+            <p
+                id="memory-message"
+                class="text-center mt-5"
+            ></p>
+
+        </form>
+
+    </main>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+    <script
+        type="module"
+        src="./scripts/addmemory.js"
+    ></script>
+
+</body>
+
 </html>
