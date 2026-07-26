@@ -1,6 +1,6 @@
 
 
-const supabase = window.supabase.createClient(
+const supabaseCleint = window.supabase.createClient(
 
 
   import.meta.env.SUPABASE_URL,
@@ -8,3 +8,5 @@ const supabase = window.supabase.createClient(
 );
 
 console.log("Connected to Supabase");
+
+export default supabaseClient;
