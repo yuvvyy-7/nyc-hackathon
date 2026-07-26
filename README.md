@@ -47,3 +47,15 @@ Kept/
 ├── dashboard.html
 ├── add-memory.html
 └── timeline.html
+
+
+## 🚀 Future Improvements
+
+- [x] ✏️ Edit and delete memories
+- [x] 🔍 Search and filter memories
+- [x] 🏷️ Custom tags and collections
+- [x] 📸 Image attachments
+- [x] ⏰ Memory reminders and resurfacing
+- [x] 📊 Personalized dashboard statistics
+- [x] 🌙 Improved dark/light mode
+- [x] 📱 Enhanced mobile experience
